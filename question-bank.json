@@ -738,6 +738,700 @@
    "answer": 2,
    "why": "Head up means you can see passing options and defenders before it is too late.",
    "diagram": null
+  },
+  {
+   "id": "Q021",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "Your team is shorthanded, 4 skaters against 5, and set up in the classic penalty-kill box shown. Where do the two defensemen (D1 and D2) play?",
+   "options": [
+    "High, near the blue line",
+    "Low, protecting the front of the net",
+    "Behind the net",
+    "Wide in the corners"
+   ],
+   "answer": 1,
+   "why": "In the box, the two defensemen hold the low side to protect the front of the net, while the two forwards hold the high side.",
+   "diagram": {
+    "p": [
+     [
+      "D1",
+      32,
+      22,
+      "u"
+     ],
+     [
+      "D2",
+      53,
+      22,
+      "u"
+     ],
+     [
+      "F1",
+      30,
+      42,
+      "u"
+     ],
+     [
+      "F2",
+      55,
+      42,
+      "u"
+     ],
+     [
+      "X1",
+      24,
+      76,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      74,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      42,
+      62,
+      "o"
+     ]
+    ],
+    "k": [
+     24,
+     76
+    ],
+    "g": "u",
+    "c": "You are defending the net at the top. Gold = your penalty kill."
+   }
+  },
+  {
+   "id": "Q022",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "On the penalty kill, what is “the house”?",
+   "options": [
+    "The scoring area in front of the net, between the faceoff circles",
+    "The penalty box",
+    "The bench area",
+    "The area behind the net"
+   ],
+   "answer": 0,
+   "why": "The house is the most dangerous scoring area. A penalty kill protects it first, and shots from the outside are much less dangerous.",
+   "diagram": null
+  },
+  {
+   "id": "Q023",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "X1 has the puck at the left point. Which ONE penalty killer should pressure him?",
+   "options": [
+    "All four penalty killers",
+    "D1 and D2 together",
+    "The goalie",
+    "F1, the high forward on that side"
+   ],
+   "answer": 3,
+   "why": "Only one player pressures the puck. The other three stay in the box and protect the house.",
+   "diagram": {
+    "p": [
+     [
+      "D1",
+      32,
+      22,
+      "u"
+     ],
+     [
+      "D2",
+      53,
+      22,
+      "u"
+     ],
+     [
+      "F1",
+      30,
+      42,
+      "u"
+     ],
+     [
+      "F2",
+      55,
+      42,
+      "u"
+     ],
+     [
+      "X1",
+      24,
+      76,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      74,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      42,
+      62,
+      "o"
+     ]
+    ],
+    "k": [
+     24,
+     76
+    ],
+    "g": "u",
+    "c": "X1 has the puck at the left point."
+   }
+  },
+  {
+   "id": "Q024",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "F1 has stepped up to pressure the puck carrier. What should F2, D1 and D2 do?",
+   "options": [
+    "Also chase the puck carrier",
+    "Skate to the bench",
+    "Stay compact in a tight shape in front of the net with sticks in the passing lanes",
+    "Spread out wide along the boards"
+   ],
+   "answer": 2,
+   "why": "One pressures, three protect. A tight shape takes away passes into the house.",
+   "diagram": {
+    "p": [
+     [
+      "F1",
+      28,
+      64,
+      "u"
+     ],
+     [
+      "F2",
+      50,
+      48,
+      "u"
+     ],
+     [
+      "D1",
+      32,
+      22,
+      "u"
+     ],
+     [
+      "D2",
+      53,
+      22,
+      "u"
+     ],
+     [
+      "X1",
+      24,
+      76,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      74,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      42,
+      62,
+      "o"
+     ]
+    ],
+    "k": [
+     24,
+     76
+    ],
+    "g": "u",
+    "c": "F1 is pressuring X1."
+   }
+  },
+  {
+   "id": "Q025",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "The puck is loose at the top of the zone and nobody has control of it. F1 is the closest penalty killer. What should he do?",
+   "options": [
+    "Wait in the box and let them get it",
+    "Go aggressively to win the puck and clear it",
+    "Skate to the bench",
+    "Pass it to the goalie"
+   ],
+   "answer": 1,
+   "why": "A loose puck is a chance to be aggressive. Win it and get it out before the power play can set up.",
+   "diagram": {
+    "p": [
+     [
+      "F1",
+      30,
+      46,
+      "u"
+     ],
+     [
+      "F2",
+      55,
+      42,
+      "u"
+     ],
+     [
+      "D1",
+      32,
+      22,
+      "u"
+     ],
+     [
+      "D2",
+      53,
+      22,
+      "u"
+     ],
+     [
+      "X1",
+      24,
+      76,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      74,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      62,
+      62,
+      "o"
+     ]
+    ],
+    "k": [
+     34,
+     60
+    ],
+    "g": "u",
+    "c": "The puck is loose. Nobody has possession."
+   }
+  },
+  {
+   "id": "Q026",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "X1 just got control of the loose puck. F1 chased it. What should F1 do now?",
+   "options": [
+    "Retreat to his spot in the box and protect the house",
+    "Keep chasing the puck deep",
+    "Stay out of the box",
+    "Skate to the corner"
+   ],
+   "answer": 0,
+   "why": "As soon as they have possession, stop chasing and get back to the box. Only one player pressures at a time.",
+   "diagram": {
+    "p": [
+     [
+      "F1",
+      41,
+      51,
+      "u"
+     ],
+     [
+      "F2",
+      55,
+      42,
+      "u"
+     ],
+     [
+      "D1",
+      32,
+      22,
+      "u"
+     ],
+     [
+      "D2",
+      53,
+      22,
+      "u"
+     ],
+     [
+      "X1",
+      36,
+      62,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      74,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      60,
+      64,
+      "o"
+     ]
+    ],
+    "k": [
+     36,
+     62
+    ],
+    "g": "u",
+    "c": "X1 now has the puck."
+   }
+  },
+  {
+   "id": "Q027",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "X4 has the puck in the right corner. How should your four penalty killers react?",
+   "options": [
+    "All four go to the corner",
+    "Nobody moves",
+    "The goalie leaves the net",
+    "The closest player pressures, and the other three collapse tight to protect the house"
+   ],
+   "answer": 3,
+   "why": "Do not chase the puck with everyone. Corner passes to the slot are what the power play wants.",
+   "diagram": {
+    "p": [
+     [
+      "D1",
+      32,
+      22,
+      "u"
+     ],
+     [
+      "D2",
+      53,
+      22,
+      "u"
+     ],
+     [
+      "F1",
+      30,
+      42,
+      "u"
+     ],
+     [
+      "F2",
+      55,
+      42,
+      "u"
+     ],
+     [
+      "X1",
+      24,
+      76,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      76,
+      24,
+      "o"
+     ],
+     [
+      "X5",
+      42,
+      62,
+      "o"
+     ]
+    ],
+    "k": [
+     76,
+     24
+    ],
+    "g": "u",
+    "c": "X4 has the puck in the right corner."
+   }
+  },
+  {
+   "id": "Q028",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "X5 stands in front of your net while the puck is at the point. Who covers X5?",
+   "options": [
+    "F1, from the high side",
+    "F2, from the high side",
+    "D1, the closest defenseman, by tying up his stick",
+    "Nobody"
+   ],
+   "answer": 2,
+   "why": "The closest low defenseman covers the front of the net so X5 cannot tip a shot or take a rebound.",
+   "diagram": {
+    "p": [
+     [
+      "D1",
+      33,
+      24,
+      "u"
+     ],
+     [
+      "D2",
+      55,
+      26,
+      "u"
+     ],
+     [
+      "F1",
+      30,
+      42,
+      "u"
+     ],
+     [
+      "F2",
+      55,
+      42,
+      "u"
+     ],
+     [
+      "X1",
+      24,
+      76,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      74,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      43,
+      19,
+      "o"
+     ]
+    ],
+    "k": [
+     24,
+     76
+    ],
+    "g": "u",
+    "c": "X5 is screening your goalie."
+   }
+  },
+  {
+   "id": "Q029",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "Your penalty kill is under heavy pressure and you have no safe pass. What is the last resort?",
+   "options": [
+    "Pass across the middle in front of your own net",
+    "Clear the puck down the ice",
+    "Stickhandle through three players",
+    "Hold it behind your net until you are hit"
+   ],
+   "answer": 1,
+   "why": "Icing is not a first choice for Peewees, so look for a safe pass or a controlled clear first. If nothing is safe, getting the puck out beats a turnover in front of your net.",
+   "diagram": null
+  },
+  {
+   "id": "Q030",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Box"
+   ],
+   "text": "The puck moves from X1 at the left point to X2 at the right point. What should your box do?",
+   "options": [
+    "F2 pressures X2 and the other three shift to keep the box tight",
+    "F1 skates across the ice chasing the puck",
+    "All four attack X2",
+    "Everyone stays still"
+   ],
+   "answer": 0,
+   "why": "The closest high forward pressures, and the box shifts together to stay between the puck and the net.",
+   "diagram": {
+    "p": [
+     [
+      "D1",
+      32,
+      22,
+      "u"
+     ],
+     [
+      "D2",
+      53,
+      22,
+      "u"
+     ],
+     [
+      "F1",
+      30,
+      42,
+      "u"
+     ],
+     [
+      "F2",
+      55,
+      42,
+      "u"
+     ],
+     [
+      "X1",
+      24,
+      76,
+      "o"
+     ],
+     [
+      "X2",
+      61,
+      76,
+      "o"
+     ],
+     [
+      "X3",
+      11,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      74,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      42,
+      62,
+      "o"
+     ]
+    ],
+    "k": [
+     61,
+     76
+    ],
+    "g": "u",
+    "c": "X2 now has the puck at the right point."
+   }
   }
  ]
 }
