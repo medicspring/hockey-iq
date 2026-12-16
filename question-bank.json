@@ -1432,6 +1432,378 @@
     "g": "u",
     "c": "X2 now has the puck at the right point."
    }
+  },
+  {
+   "id": "Q031",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Offense",
+    "Forecheck"
+   ],
+   "text": "Your penalty kill is in the offensive zone. X1 has the puck behind their net. F1 is your one forechecker. What should he do?",
+   "options": [
+    "Chase the puck behind the net at full speed",
+    "Skate to the bench",
+    "Stand at the blue line with the defensemen",
+    "Show light pressure on the puck side and stay in front of the puck, not chasing behind the net"
+   ],
+   "answer": 3,
+   "why": "One player gives light pressure to make them rush a pass, without going behind the puck. Chasing deep gets you caught behind the play.",
+   "diagram": {
+    "p": [
+     [
+      "F1",
+      28,
+      18,
+      "u"
+     ],
+     [
+      "F2",
+      42,
+      50,
+      "u"
+     ],
+     [
+      "D1",
+      30,
+      70,
+      "u"
+     ],
+     [
+      "D2",
+      56,
+      70,
+      "u"
+     ],
+     [
+      "X1",
+      30,
+      4,
+      "o"
+     ],
+     [
+      "X2",
+      60,
+      24,
+      "o"
+     ],
+     [
+      "X3",
+      42,
+      34,
+      "o"
+     ],
+     [
+      "X4",
+      12,
+      42,
+      "o"
+     ],
+     [
+      "X5",
+      72,
+      42,
+      "o"
+     ]
+    ],
+    "k": [
+     30,
+     4
+    ],
+    "g": "o",
+    "c": "Your penalty kill is attacking the net at the top. X1 has the puck behind the net."
+   }
+  },
+  {
+   "id": "Q032",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Offense",
+    "Positioning"
+   ],
+   "text": "On the penalty kill in the offensive zone, where should your two defensemen (D1 and D2) stay?",
+   "options": [
+    "Deep in the corners with the forwards",
+    "Behind the other team’s net",
+    "High, near the blue line, ready to stop a quick rush",
+    "In front of their goalie"
+   ],
+   "answer": 2,
+   "why": "Keeping both defensemen high protects against a breakout or a breakaway if the other team wins the puck.",
+   "diagram": {
+    "p": [
+     [
+      "F1",
+      30,
+      34,
+      "u"
+     ],
+     [
+      "F2",
+      42,
+      52,
+      "u"
+     ],
+     [
+      "D1",
+      30,
+      70,
+      "u"
+     ],
+     [
+      "D2",
+      56,
+      70,
+      "u"
+     ],
+     [
+      "X1",
+      20,
+      26,
+      "o"
+     ],
+     [
+      "X2",
+      62,
+      26,
+      "o"
+     ],
+     [
+      "X3",
+      42,
+      34,
+      "o"
+     ],
+     [
+      "X4",
+      12,
+      50,
+      "o"
+     ],
+     [
+      "X5",
+      72,
+      50,
+      "o"
+     ]
+    ],
+    "k": [
+     20,
+     26
+    ],
+    "g": "o",
+    "c": "X1 has the puck in the corner. Your D stay high."
+   }
+  },
+  {
+   "id": "Q033",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Offense",
+    "Forecheck"
+   ],
+   "text": "Why does the penalty kill use light pressure in the offensive zone instead of heavy pressure?",
+   "options": [
+    "Light pressure scores more goals",
+    "Heavy pressure commits players deep and leaves them caught behind the play",
+    "Heavy pressure is against the rules",
+    "It does not matter"
+   ],
+   "answer": 1,
+   "why": "The goal is to force a mistake, such as a rushed pass or a turnover, without leaving your team out of position.",
+   "diagram": null
+  },
+  {
+   "id": "Q034",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Neutral Zone",
+    "Positioning"
+   ],
+   "text": "A power-play player carries the puck through the neutral zone toward your end. Where do you want to push him?",
+   "options": [
+    "To the outside, toward the boards, with your stick in the passing lane",
+    "Straight up the middle of the ice",
+    "Behind your own net",
+    "Wherever he wants"
+   ],
+   "answer": 0,
+   "why": "Forcing the puck carrier wide takes away the middle and shortens his passing options. A stick in the lane helps cut off passes.",
+   "diagram": null
+  },
+  {
+   "id": "Q035",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Offense",
+    "Backcheck"
+   ],
+   "text": "F1 shoots and misses, and the other team gets the puck and starts the other way. What is your first priority?",
+   "options": [
+    "Stay and look for another shot",
+    "Celebrate the chance",
+    "Skate to the bench",
+    "Hustle back into position to stop an odd-man rush"
+   ],
+   "answer": 3,
+   "why": "Shooting is good, but getting back quickly matters most on the penalty kill. A 3-on-2 can turn into a goal against.",
+   "diagram": {
+    "p": [
+     [
+      "F1",
+      38,
+      24,
+      "u"
+     ],
+     [
+      "F2",
+      52,
+      34,
+      "u"
+     ],
+     [
+      "D1",
+      28,
+      72,
+      "u"
+     ],
+     [
+      "D2",
+      56,
+      72,
+      "u"
+     ],
+     [
+      "X1",
+      40,
+      56,
+      "o"
+     ],
+     [
+      "X2",
+      20,
+      54,
+      "o"
+     ],
+     [
+      "X3",
+      62,
+      54,
+      "o"
+     ],
+     [
+      "X4",
+      14,
+      26,
+      "o"
+     ],
+     [
+      "X5",
+      72,
+      30,
+      "o"
+     ]
+    ],
+    "k": [
+     40,
+     56
+    ],
+    "g": "o",
+    "c": "X1 has the puck and starts a rush with X2 and X3. Only your D are back."
+   }
+  },
+  {
+   "id": "Q036",
+   "category": "Special Teams: Penalty Kill",
+   "tags": [
+    "Special Teams",
+    "Penalty Kill",
+    "Neutral Zone",
+    "Loose Puck"
+   ],
+   "text": "The puck is loose near the blue line and nobody has control. Who goes after it?",
+   "options": [
+    "All four chase it",
+    "Nobody, wait for them to get it",
+    "The closest penalty killer attacks it, and the other three stay in position",
+    "The goalie"
+   ],
+   "answer": 2,
+   "why": "A loose puck is the time to be aggressive. Once the other team gets it, retreat to your positions and do not chase.",
+   "diagram": {
+    "p": [
+     [
+      "F1",
+      38,
+      56,
+      "u"
+     ],
+     [
+      "F2",
+      46,
+      46,
+      "u"
+     ],
+     [
+      "D1",
+      26,
+      72,
+      "u"
+     ],
+     [
+      "D2",
+      58,
+      72,
+      "u"
+     ],
+     [
+      "X1",
+      20,
+      54,
+      "o"
+     ],
+     [
+      "X2",
+      66,
+      56,
+      "o"
+     ],
+     [
+      "X3",
+      14,
+      30,
+      "o"
+     ],
+     [
+      "X4",
+      72,
+      30,
+      "o"
+     ],
+     [
+      "X5",
+      42,
+      36,
+      "o"
+     ]
+    ],
+    "k": [
+     40,
+     68
+    ],
+    "g": "o",
+    "c": "The puck is loose. F1 is the closest."
+   }
   }
  ]
 }
